@@ -1,0 +1,7 @@
+body .page__content em {
+    color: var(--text);
+}
+
+body .projects-card__status--archived {
+    color: var(--red);
+}

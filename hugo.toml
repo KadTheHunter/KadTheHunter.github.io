@@ -1,0 +1,103 @@
+# IMPORTANT NOTES:
+# These files may need editing when Rewired is updated:
+# - layouts/projects/section.html - Overridden to change .RegularPages.ByDate.Reverse to .RegularPages.ByWeight, and add the Archived filter button
+# These files shouldn't need editing, but are custom:
+# - i18n/en.toml - Overridden to add "Archived"
+# - assets/css/pages/gallery.css - Holds the gallery CSS
+# - assets/css/pages/callout.css - Holds the callout CSS
+# - assets/css/pages/custom.css - Holds all other custom CSS
+#   - All selectors are prefaced with body to override rewireds specificity once merged into rewired.css
+# - layouts/shortcodes/gallery.html - Holds the gallery HTML shortcode, shouldn't ever break
+
+baseURL = "https://kadthehunter.github.io/"
+title = "Shouting into the Void"
+theme = "rewired"
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+
+[taxonomies]
+tag = "tags"
+category = "categories"
+
+[params]
+blogPageSize = 5
+
+[params.toc]
+enabled = true
+ordered = true
+startLevel = 1
+endLevel = 3
+
+[languages]
+
+# In the future I want to add Sanctian as an option cus it would be funny
+[languages.en]
+label = "English"
+locale = "en-US"
+weight = 1
+contentDir = "content/"
+title = "Shouting into the Void"
+
+[languages.en.params]
+author = "Kaddicus"
+descriptionLines = [
+  "A blog for my brain,",
+  "a portfolio for my projects,",
+  "a void for my voice.",
+]
+tagline = "Social media might ban me, but I'll never ban myself >:D"
+
+[languages.en.params.footer]
+text = 'Shouting into the Void // made with ♥ and [Hugo](https://gohugo.io/) // theme: [rewired](https://github.com/RigleGit/rewired)'
+prompt = "user@sitv:~$"
+
+[[languages.en.menus.main]]
+name = "home"
+pageRef = "/"
+weight = 10
+
+[[languages.en.menus.main]]
+name = "blog"
+pageRef = "/posts"
+weight = 20
+
+[[languages.en.menus.main]]
+name = "projects"
+pageRef = "/projects"
+weight = 30
+
+[[languages.en.menus.main]]
+name = "about"
+pageRef = "/about"
+weight = 40
+
+[[languages.en.params.social]]
+name = "GitHub"
+url = "https://github.com/KadTheHunter"
+icon = "fa-brands fa-github"
+
+[[languages.en.params.social]]
+name = "Discord"
+url = "https://discord.gg/gvY4rYTgMa"
+icon = "fa-brands fa-discord"
+
+[[languages.en.params.subnodes]]
+name = "sanctum"
+url = "https://kadthehunter.github.io/sanctum/"
+description = "Lore wiki for the Sanctum project."
+
+[[languages.en.params.subnodes]]
+name = "media-ratings"
+url = "https://kadthehunter.github.io/Media-Ratings/"
+description = "Ratings and reviews of the media I consume."
+
+[[languages.en.params.subnodes]]
+name = "scale-checker"
+url = "https://kadthehunter.github.io/ScaleChecker/"
+description = "Check Scale values in /summon commands."
+
+[markup]
+[markup.goldmark]
+[markup.goldmark.renderer]
+unsafe = true
