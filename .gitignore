@@ -1,6 +1,5 @@
-_site
-.sass-cache
-.jekyll-metadata
-Gemfile.lock
-/Default Posts/
-.idea
+/.hugo_build.lock
+/public/
+/resources/
+/.idea/
+/NOTES.md
