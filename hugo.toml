@@ -49,7 +49,7 @@ descriptionLines = [
 tagline = "Social media might ban me, but I'll never ban myself >:D"
 
 [languages.en.params.footer]
-text = 'Shouting into the Void // made with ♥ and [Hugo](https://gohugo.io/) // theme: [rewired](https://github.com/RigleGit/rewired)'
+text = '''Shouting into the Void // made with ♥ and [Hugo](https://gohugo.io/) // theme: [rewired](https://github.com/RigleGit/rewired) <script data-goatcounter="https://kaddicus.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'''
 prompt = "user@sitv:~$"
 
 [[languages.en.menus.main]]
