@@ -10,4 +10,4 @@ tags: ["Minecraft", "Display Entities", "Utility"]
 projectUrl: "https://kadthehunter.github.io/ScaleChecker/"
 ---
 
-**Scale Checker**
+**Scale Checker** is a web tool and companion Python script that inspects every transformation matrix in a Minecraft `/summon` command and flags scales above your threshold. Exists because some model authors scale transparent head layers into the tens of thousands, utterly ignorant of the rendering glitches this causes in-game.

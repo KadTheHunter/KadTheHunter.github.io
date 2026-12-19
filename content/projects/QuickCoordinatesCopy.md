@@ -10,4 +10,4 @@ tags: ["Minecraft", "Mod", "Utility"]
 projectUrl: "https://modrinth.com/mod/quickcoordinatescopy-enhanced"
 ---
 
-**Quick Coordinates Copy: Enhanced**
+**Quick Coordinates Copy: Enhanced** is a client-side Fabric mod that allows you to copy your in-game position to the clipboard combined with arbitrary text, all with a single keybind. An enhanced continuation of Simplex-Dev's [QuickCoordsCopy](https://github.com/Simplex-Dev/QuickCoordsCopy), adding yaw/pitch and extra format variables.

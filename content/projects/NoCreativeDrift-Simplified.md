@@ -10,4 +10,4 @@ tags: ["Minecraft", "Mod", "Utility"]
 projectUrl: "https://github.com/KadTheHunter/NoCreativeDrift-Simplified"
 ---
 
-**No Creative Drift: Simplified**
+**No Creative Drift: Simplified** is a client-side Fabric mod with one job: to control how much (or rather how little) you slide when you stop moving in creative mode. Heavily based on DarkPred's [NoCreativeDrift](https://github.com/DarkPred/NoCreativeDrift).

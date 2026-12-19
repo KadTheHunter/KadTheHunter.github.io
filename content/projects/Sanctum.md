@@ -10,4 +10,4 @@ tags: ["Minecraft", "Build", "Lore", "Odyssey Freedom"]
 projectUrl: "https://kadthehunter.github.io/sanctum/"
 ---
 
-**Sanctum**
+**Sanctum** is a cross-format worldbuilding project: a Minecraft build and a custom lore wiki, centered around the both the group and the manor Sanctum, as well as the Nightingale family, and the larger galaxy.

@@ -10,4 +10,4 @@ tags: ["Minecraft", "Mod", "Utility"]
 projectUrl: "https://modrinth.com/mod/nojumpdelay-enhanced"
 ---
 
-**No Jump Delay: Enhanced**
+**No Jump Delay: Enhanced** is a client-side Fabric mod that sets the jumping cooldown to zero, so jump can be held instead of spammed. Archived and delisted from Modrinth over their content policy; The source stays public and open for anyone who wants it.

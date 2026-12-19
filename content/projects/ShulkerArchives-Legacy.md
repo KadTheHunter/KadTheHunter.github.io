@@ -10,4 +10,4 @@ tags: ["Minecraft", "NBT", "Archival"]
 projectUrl: "https://kadthehunter.github.io/ShulkerArchives-Legacy/"
 ---
 
-**The Shulker Archives: Legacy**
+**The Shulker Archives: Legacy** is a website-based Minecraft archive of items made with NBT Data. Succeeded by [The Shulker Archives]({{< ref "ShulkerArchives.md" >}}).

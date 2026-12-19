@@ -10,4 +10,4 @@ tags: ["Minecraft", "Server", "Build"]
 projectUrl: "https://www.planetminecraft.com/server/odyssey-freedom/"
 ---
 
-**Odyssey Freedom**
+**Odyssey Freedom** is a Creative/FreeBuild server that goes back to basics: creative mode, multiple large worlds with `world_flat` as the primary, CoreProtect rollbacks, no Plots or Claims, with one modern courtesy: every player gets tools that used to be staff-only. FastAsyncWorldEdit, ImageFrame, EasyArmorStands, ItemEditor and more, in everyone's hands.

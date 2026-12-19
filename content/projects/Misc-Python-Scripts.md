@@ -10,4 +10,4 @@ tags: ["Python", "Scripts", "Utility"]
 projectUrl: "https://github.com/KadTheHunter/Misc-Python-Scripts"
 ---
 
-**Misc. Python Scripts**
+**Misc. Python Scripts** is a junk drawer: small, single-purpose Python scripts written to automate menial tasks in my own workflows, published as-is in case something in here saves someone else an afternoon.

@@ -10,4 +10,4 @@ tags: ["Minecraft", "NBT", "Components", "Item Making"]
 projectUrl: "https://github.com/KadTheHunter/awesome-nbt"
 ---
 
-**Media Ratings**
+**awesome-nbt** is the curated list of tools, resources, and references for Minecraft's NBT and component data: editors, generators, documentation, and archives, each tagged with its status, version limits, and whether it's open source or paid.

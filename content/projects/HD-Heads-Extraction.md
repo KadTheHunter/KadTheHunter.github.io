@@ -10,4 +10,4 @@ tags: ["Minecraft", "NBT", "Archival"]
 projectUrl: "https://github.com/KadTheHunter/HD-Heads-Extraction"
 ---
 
-**HD Heads Extraction**
+**HD Heads Extraction** is an archive of extracted copies of Minecraft Java's [HD Heads](https://blog.videogamesm12.me/2025/08/04/hd-heads-and-how-they-worked), including the cropped variants, plus the script that does the extracting and cropping.

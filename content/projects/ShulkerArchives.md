@@ -10,4 +10,4 @@ tags: ["Minecraft", "NBT", "Archival"]
 projectUrl: "https://kadthehunter.github.io/ShulkerArchives/"
 ---
 
-**The Shulker Archives**
+**The Shulker Archives** is a Minecraft map-based archive of items made with NBT and Component Data. Succeeded by [NBT Library]({{< ref "NBT-Library.md" >}}), preceded by [The Shulker Archives: Legacy]({{< ref "ShulkerArchives-Legacy.md" >}}).

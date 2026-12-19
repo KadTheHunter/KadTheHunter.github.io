@@ -10,4 +10,4 @@ tags: ["Minecraft Bedrock", "Scripts", "Utility"]
 projectUrl: "https://github.com/KadTheHunter/MadCommands"
 ---
 
-**Mad Commands**
+**Mad Commands** is an archive of the scripts used with the [Mad Commands](https://mad-hon.com/MadCommands/) plugin on the final iteration of XOXO High RolePlay, from my Bedrock server era.

@@ -10,4 +10,4 @@ tags: ["Minecraft", "Lore"]
 projectUrl: "https://github.com/KadTheHunter/Kydykos-Nebula"
 ---
 
-**Kædykos Nebula**
+**Kædykos Nebula** is a static wiki for the Kædykos Nebula and the Neurax Project: the first home of my worldbuilding lore, written before Sanctum existed.
