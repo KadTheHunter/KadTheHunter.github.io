@@ -1,5 +1,6 @@
 # IMPORTANT NOTES:
 # These files may need editing when Rewired is updated:
+# - layouts/term.html - Overridden to remove the # in term-title
 # - layouts/page.html - Overridden to change <footer> to use /partials/post-nav.html
 # - layouts/projects/section.html - Overridden to change .RegularPages.ByDate.Reverse to .RegularPages.ByWeight, and add the Archived filter button
 # These files shouldn't need editing, but are custom:
