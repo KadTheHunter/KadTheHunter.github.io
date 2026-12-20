@@ -1,0 +1,14 @@
+body .post-nav{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1rem;
+    margin-top:2rem
+}
+body .post-nav .next-post{
+    margin:0
+}
+@media (max-width:640px){
+    body .post-nav{
+        grid-template-columns:1fr
+    }
+}

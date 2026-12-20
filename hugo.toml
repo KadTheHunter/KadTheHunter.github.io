@@ -1,13 +1,16 @@
 # IMPORTANT NOTES:
 # These files may need editing when Rewired is updated:
+# - layouts/page.html - Overridden to change <footer> to use /partials/post-nav.html
 # - layouts/projects/section.html - Overridden to change .RegularPages.ByDate.Reverse to .RegularPages.ByWeight, and add the Archived filter button
 # These files shouldn't need editing, but are custom:
 # - i18n/en.toml - Overridden to add "Archived"
 # - assets/css/pages/gallery.css - Holds the gallery CSS
 # - assets/css/pages/callout.css - Holds the callout CSS
+# - assets/css/pages/footer.css - Holds the Previous/Next button CSS
 # - assets/css/pages/custom.css - Holds all other custom CSS
 #   - All selectors are prefaced with body to override rewireds specificity once merged into rewired.css
 # - layouts/shortcodes/gallery.html - Holds the gallery HTML shortcode, shouldn't ever break
+# - layouts/partials/posts/post-nav.html - Holds the updated Previous/Next post buttons
 
 baseURL = "https://kadthehunter.github.io/"
 title = "Shouting into the Void"

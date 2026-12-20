@@ -1,0 +1,33 @@
+{{- $pages := .CurrentSection.RegularPages.ByDate.Reverse -}}
+{{- $i := -1 -}}
+{{- range $k, $p := $pages -}}
+{{- if eq $p.RelPermalink $.RelPermalink }}{{ $i = $k }}{{ end -}}
+{{- end -}}
+{{- $newer := "" -}}
+{{- $older := "" -}}
+{{- if gt $i 0 }}{{ $newer = index $pages (sub $i 1) }}{{ end -}}
+{{- if and (ge $i 0) (lt $i (sub (len $pages) 1)) }}{{ $older = index $pages (add $i 1) }}{{ end -}}
+{{- if or $older $newer }}
+<nav class="post-nav" aria-label="Post navigation">
+    {{- with $older }}
+    <a class="next-post" href="{{ .RelPermalink }}">
+        <span class="next-post__left" aria-hidden="true">←</span>
+        <span class="next-post__content">
+      <span class="next-post__label">Older</span>
+      <span class="next-post__title">{{ .Title }}</span>
+    </span>
+        <span class="next-post__right" aria-hidden="true"></span>
+    </a>
+    {{- else }}<span class="post-nav__empty" aria-hidden="true"></span>{{ end }}
+    {{- with $newer }}
+    <a class="next-post" href="{{ .RelPermalink }}">
+        <span class="next-post__left" aria-hidden="true"></span>
+        <span class="next-post__content">
+      <span class="next-post__label">Newer</span>
+      <span class="next-post__title">{{ .Title }}</span>
+    </span>
+        <span class="next-post__right" aria-hidden="true">→</span>
+    </a>
+    {{- else }}<span class="post-nav__empty" aria-hidden="true"></span>{{ end }}
+</nav>
+{{- end }}
