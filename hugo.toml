@@ -106,11 +106,6 @@ url = "https://kadthehunter.github.io/sanctum/"
 description = "Lore wiki for the Sanctum project."
 
 [[languages.en.params.subnodes]]
-name = "media-ratings"
-url = "https://kadthehunter.github.io/Media-Ratings/"
-description = "Ratings and reviews of the media I consume."
-
-[[languages.en.params.subnodes]]
 name = "scale-checker"
 url = "https://kadthehunter.github.io/ScaleChecker/"
 description = "Check Scale values in /summon commands."

@@ -1,7 +1,7 @@
 ---
 title: "Media Ratings"
 date: 2026-03-01
-weight: 60
+weight: 145
 description: "Over-engineered website showcasing ratings and reviews of the media I consume."
 icon: "fa-solid fa-star"
 accent: "#e0a838"
