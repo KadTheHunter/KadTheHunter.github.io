@@ -76,6 +76,11 @@ pageRef = "/posts"
 weight = 20
 
 [[languages.en.menus.main]]
+name = "reviews"
+pageRef = "/categories/reviews"
+weight = 25
+
+[[languages.en.menus.main]]
 name = "projects"
 pageRef = "/projects"
 weight = 30
