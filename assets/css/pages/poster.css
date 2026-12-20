@@ -1,0 +1,22 @@
+.poster-figure{
+    margin:1.5rem auto 0;
+    text-align:center
+}
+body .poster-figure img{
+    display:inline-block;
+    border:1px solid rgba(98,114,164,.5);
+    border-radius:.4rem;
+    background:rgba(68,71,90,.22);
+    box-shadow:0 4px 14px rgba(0,0,0,.25);
+    transition:border-color .15s ease,transform .15s ease;
+}
+.poster-figure img:hover{
+    border-color:#bd93f9;
+    transform:translateY(-2px)
+}
+.poster-figure figcaption{
+    margin-top:.5rem;
+    font-size:.75rem;
+    letter-spacing:.04em;
+    color:#8494c7
+}

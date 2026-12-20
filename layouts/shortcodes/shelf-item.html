@@ -1,0 +1,19 @@
+{{- $src := .Get "src" -}}
+{{- $label := .Get "label" -}}
+{{- $alt := .Get "alt" | default $label -}}
+{{- $title := .Get "title" -}}
+{{- $rating := .Get "rating" -}}
+{{- $tier := .Get "tier" -}}
+{{- $width := .Get "width" | default "120" -}}
+{{- with $src }}
+<div class="shelf-item" style="width:{{ $width }}px">
+    <img src="{{ . }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
+    {{- with $label }}<span class="shelf-item__label">{{ . }}</span>{{ end }}
+    {{- if $rating }}
+    <span class="shelf-item__score">
+    {{- with $tier }}<span class="shelf-item__tier" data-tier="{{ lower . }}">{{ upper . }}</span>{{ end }}
+    <strong>{{ $rating }}</strong>
+  </span>
+    {{- end }}
+</div>
+{{- end }}

@@ -1,0 +1,11 @@
+{{- $src := .Get "src" | default .Page.Params.poster -}}
+{{- $alt := .Get "alt" | default .Page.Title -}}
+{{- $title := .Get "title" -}}
+{{- if $title }}{{ $title = replace $title "||" "\n" }}{{ end -}}
+{{- $width := .Get "width" | default "220" -}}
+{{- with $src }}
+<figure class="poster-figure">
+    <img src="{{ . }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} style="width:{{ $width }}px;max-width:100%;height:auto" decoding="async" fetchpriority="high">
+    {{- with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- end }}

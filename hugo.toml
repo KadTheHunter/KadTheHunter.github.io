@@ -7,11 +7,20 @@
 # - i18n/en.toml - Overridden to add "Archived"
 # - assets/css/pages/gallery.css - Holds the gallery CSS
 # - assets/css/pages/callout.css - Holds the callout CSS
+# - assets/css/pages/poster.css - Holds the poster CSS
+# - assets/css/pages/score.css - Holds the score CSS
+# - assets/css/pages/shelf.css - Holds the shelf CSS
 # - assets/css/pages/footer.css - Holds the Previous/Next button CSS
 # - assets/css/pages/custom.css - Holds all other custom CSS
 #   - All selectors are prefaced with body to override rewireds specificity once merged into rewired.css
-# - layouts/shortcodes/gallery.html - Holds the gallery HTML shortcode, shouldn't ever break
 # - layouts/partials/posts/post-nav.html - Holds the updated Previous/Next post buttons
+# - layouts/shortcodes/gallery.html - Holds the gallery HTML shortcode
+# - layouts/shortcodes/callout.html - Holds the callout HTML shortcode
+# - layouts/shortcodes/poster.html - Holds the poster HTML shortcode
+# - layouts/shortcodes/score.html - Holds the score HTML shortcode
+# - layouts/shortcodes/shelf.html - Holds the shelf HTML shortcode
+# - layouts/shortcodes/shelf-item.html - Holds the shelf-item HTML shortcode
+# - layouts/shortcodes/spoiler.html - Holds the spoiler HTML shortcode
 
 baseURL = "https://kadthehunter.github.io/"
 title = "Shouting into the Void"

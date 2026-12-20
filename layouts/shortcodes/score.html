@@ -1,0 +1,27 @@
+{{- $p := .Page.Params -}}
+{{- $keys := slice "story" "lyrics" "prose" "audio" "visual" "rating" "tier" -}}
+{{- $vals := dict -}}
+{{- range $k := $keys -}}
+{{- if isset $p $k }}{{ $vals = merge $vals (dict $k (index $p $k)) }}{{ end -}}
+{{- end -}}
+{{- range $k := $keys -}}
+{{- with $.Get $k }}{{ $vals = merge $vals (dict $k .) }}{{ end -}}
+{{- end -}}
+{{- $axes := slice
+(dict "key" "story"  "label" "Story")
+(dict "key" "lyrics" "label" "Lyrics")
+(dict "key" "prose"  "label" "Prose")
+(dict "key" "audio"  "label" "Audio")
+(dict "key" "visual" "label" "Visual")
+-}}
+<div class="score-box" role="group" aria-label="Review scores">
+    {{- with $vals.tier }}
+    <div class="score tier" data-tier="{{ lower . }}"><span>Tier</span><strong>{{ upper . }}</strong></div>
+    {{- end }}
+    {{- if isset $vals "rating" }}
+    <div class="score overall"><span>Overall</span><strong>{{ $vals.rating }}<small>/10</small></strong></div>
+    {{- end }}
+    {{- range $axes }}{{ if isset $vals .key }}
+    <div class="score"><span>{{ .label }}</span><strong>{{ index $vals .key }}<small>/10</small></strong></div>
+    {{- end }}{{ end }}
+</div>
