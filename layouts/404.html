@@ -1,0 +1,18 @@
+<head>
+    <title>404 - Page Not Found</title>
+    <style>
+        body{background:#1e2122;color:#e8e6e3;font-family:system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;justify-content:center;align-items:center;height:100vh;margin:0;text-align:center}.container{max-width:600px;padding:20px;position:relative;z-index:10000000}h1{font-size:4rem;margin:0;color:gold}p{font-size:1.25rem;color:#8b949e;margin-bottom:2rem}a{display:inline-block;padding:12px 24px;background:#30363d;color:#c9d1d9;text-decoration:none;border-radius:8px;font-weight:700;transition:background 0.3s}a:hover{background:#484f58}.creepy-glitch{font-size:8rem;font-weight:700;color:#ff1a1a;position:relative;letter-spacing:.1em;text-shadow:0 0 15px rgb(255 0 0 / .8);animation:text-flicker 4s infinite;overflow:hidden;display:inline-block}.creepy-glitch::before,.creepy-glitch::after{content:attr(data-text);position:absolute;top:0;left:0;width:100%;height:100%}.creepy-glitch::before{color:maroon;z-index:-1;animation:glitch-creep-1 5.5s infinite linear alternate-reverse;filter:blur(4px);opacity:.8}.creepy-glitch::after{color:#e0e0e0;z-index:-2;animation:glitch-creep-2 5s infinite linear alternate-reverse;filter:blur(2px);opacity:.6}@keyframes text-flicker{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.3}}@keyframes glitch-creep-1{0%{clip-path:inset(10% 0 80% 0);transform:translate(-4px,2px) skew(2deg)}20%{clip-path:inset(80% 0 5% 0);transform:translate(4px,-2px) skew(-2deg)}40%{clip-path:inset(30% 0 40% 0);transform:translate(-4px,1px) skew(1deg)}60%{clip-path:inset(60% 0 20% 0);transform:translate(4px,-1px) skew(-1deg)}80%{clip-path:inset(5% 0 70% 0);transform:translate(-4px,2px) skew(2deg)}100%{clip-path:inset(40% 0 30% 0);transform:translate(4px,-2px) skew(-2deg)}}@keyframes glitch-creep-2{0%{clip-path:inset(20% 0 60% 0);transform:translate(2px,-4px) skew(-1deg)}25%{clip-path:inset(70% 0 10% 0);transform:translate(-2px,4px) skew(1deg)}50%{clip-path:inset(10% 0 80% 0);transform:translate(2px,-1px) skew(-2deg)}75%{clip-path:inset(50% 0 30% 0);transform:translate(-2px,1px) skew(2deg)}100%{clip-path:inset(30% 0 50% 0);transform:translate(2px,-4px) skew(-1deg)}}body::after{content:"";position:fixed;inset:0;background:linear-gradient(to bottom,#fff0,#fff0 50%,rgb(0 0 0 / .25) 50%,rgb(0 0 0 / .25));background-size:100% 4px;pointer-events:none;z-index:9999}#home-btn{display:inline-block;padding:12px 24px;background:#30363d;color:#c9d1d9;text-decoration:none;border-radius:8px;font-weight:700;transition:background 0.2s;position:relative}#home-btn.broken{transform:rotate(15deg) skewX(-20deg) translateX(30px);background:#ff1a1a;color:#000;text-shadow:2px 2px 0 rgb(255 255 255 / .5);box-shadow:5px 5px 0 maroon;animation:sharp-snap 0.15s ease-in-out;pointer-events:none}@keyframes sharp-snap{0%{transform:rotate(0deg) skewX(0deg) translateX(0)}40%{transform:rotate(-8deg) skewX(15deg) translateX(-15px)}100%{transform:rotate(15deg) skewX(-20deg) translateX(30px)}}
+    </style>
+</head>
+<body>
+<main class="container">
+    <div class="glitch-wrapper">
+        <h1 class="creepy-glitch" data-text="404">404</h1>
+    </div>
+    <p>Page Not Found.<br>The page you're looking for has been recategorized, or perhaps it never even existed at all...</p>
+    <a href="/" id="home-btn">Return to Homepage</a>
+</main>
+<script>
+    document.getElementById('home-btn').addEventListener('click',function(e){e.preventDefault();const btn=this;btn.classList.add('broken');btn.textContent='REROUTING...';setTimeout(()=>{window.location.href=btn.getAttribute('href')},600)})
+</script>
+</body>
